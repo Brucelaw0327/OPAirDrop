@@ -53,10 +53,10 @@ import java.util.regex.Pattern;
  */
 public final class AppUpdater {
 
-    public static final String REPO = "https://github.com/cyan-lamp/OPAirDrop";
+    public static final String REPO = "https://github.com/Brucelaw0327/OPAirDrop";
     private static final String RELEASES_API =
-            "https://api.github.com/repos/cyan-lamp/OPAirDrop/releases/latest";
-    private static final String PLATFORM_TAG = "sm8750";
+            "https://api.github.com/repos/Brucelaw0327/OPAirDrop/releases/latest";
+    private static final String PLATFORM_TAG = "ace6";
     private static final int TIMEOUT_MS = 8000;
     private static final int DOWNLOAD_TIMEOUT_MS = 20000;
     private static final int MAX_REDIRECTS = 6;
